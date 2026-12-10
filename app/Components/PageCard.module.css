@@ -4,4 +4,20 @@
   display: flex;
   flex-flow: row wrap;
   align-items: center;
+  width: 40%;
+}
+
+.PageList {
+  display: flex;
+  flex-flow: column wrap;
+  box-sizing: border-box;
+  justify-content: center;
+}
+
+.button {
+  padding: 10px;
+  border-radius: 15px;
+  border: 0;
+  padding: 10px;
+  width: 75%;
 }

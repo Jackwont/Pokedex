@@ -2,41 +2,41 @@ export const pokemon = [
   {
     id: 1,
     name: "Bulbasaur",
-    type: "(Grass, Poison)",
+    type: ["Grass", "Poison"],
   },
   {
     id: 4,
     name: "Charmander",
-    type: "(Fire)",
+    type: ["Fire"],
   },
   {
     id: 7,
     name: "Squirtle",
-    type: "(Water)",
+    type: ["Water"],
   },
   {
     id: 25,
     name: "Pikachu",
-    type: "(Electric)",
+    type: ["Electric"],
   },
   {
     id: 39,
     name: "Jigglypuff",
-    type: "(Normal, Fairy)",
+    type: ["Normal", "Fairy"],
   },
   {
     id: 52,
     name: "Meowth",
-    type: "(Normal)",
+    type: ["Normal"],
   },
   {
     id: 94,
     name: "Gengar",
-    type: "(Ghost, Poison)",
+    type: ["Ghost", "Poison"],
   },
   {
     id: 133,
     name: "Eevee",
-    type: "(Normal)",
+    type: ["Normal"],
   },
 ];
