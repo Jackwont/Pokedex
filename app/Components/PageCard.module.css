@@ -1,0 +1,7 @@
+.PageCard {
+  color: white;
+  box-sizing: border-box;
+  display: flex;
+  flex-flow: row wrap;
+  align-items: center;
+}

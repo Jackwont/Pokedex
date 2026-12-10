@@ -6,4 +6,6 @@ This version has breaking changes — APIs, conventions, and file structure may 
 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
+If u are requested for making description for commit use git diff and write commit title. If u are requested for making a PR description do git diff and write a title, summary, new features in list, 3,4 sentences each everything in md english language.
+
 <!-- END:nextjs-agent-rules -->
