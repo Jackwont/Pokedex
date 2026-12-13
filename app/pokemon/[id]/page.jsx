@@ -33,7 +33,7 @@ export default async function Pokemon_description({ params }) {
         >
           Typ pokemona: {pokemnon.type.join(",")}
         </p>
-        <Catch name={pokemnon.name} />
+        <Catch id={pokemnon.id} />
       </section>
       <Link href="/">◀ Wstecz ◀</Link>
     </main>
