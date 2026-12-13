@@ -8,7 +8,9 @@ export default function PageList({ pokemons }) {
   const [type, settype] = useState("all");
   const searchRef = useRef(null);
 
-  useEffect(() => {});
+  useEffect(() => {
+    searchRef.current.focus();
+  }, []);
 
   const visible_pokemons = pokemons.filter(
     (p) =>
