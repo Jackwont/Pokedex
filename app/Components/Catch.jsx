@@ -1,26 +1,11 @@
 "use client";
 import styles from "./PageCard.module.css";
 import { pokemon as Initialpokemons } from "../data/pokemon";
-import { useState, useEffect } from "react";
+import { useLocalStorage } from "../hooks/useLocalStorage";
 
 export default function Catch({ id }) {
-  const [pokemons, setpokemons] = useState(Initialpokemons);
-  const [loaded, setLoaded] = useState(false);
+  const [pokemons, setpokemons] = useLocalStorage("pokemons", Initialpokemons);
   const pokemon = pokemons.find((p) => p.id === id);
-
-  useEffect(() => {
-    const stored = localStorage.getItem("pokemons");
-    if (stored) {
-      setpokemons(JSON.parse(stored));
-    }
-    setLoaded(true);
-  }, []);
-
-  useEffect(() => {
-    if (loaded) {
-      localStorage.setItem("pokemons", JSON.stringify(pokemons));
-    }
-  }, [pokemons, loaded]);
 
   return (
     <>

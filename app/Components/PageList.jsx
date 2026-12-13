@@ -20,25 +20,35 @@ export default function PageList({ pokemons }) {
 
   return (
     <div className={styles.PageList}>
-      <input
-        ref={searchRef}
-        placeholder="Szukaj ..."
-        type="text"
-        value={letters}
-        onChange={(e) => setletters(e.target.value)}
-      />
-      <select value={type} onChange={(e) => settype(e.target.value)}>
-        <option value="all">Wszystkie</option>
-        <option value="Fire">Fire</option>
-        <option value="Water">Water</option>
-        <option value="Normal">Normal</option>
-      </select>
+      <nav className={styles.top}>
+        <input
+          className={styles.search}
+          ref={searchRef}
+          placeholder="Szukaj ..."
+          type="text"
+          value={letters}
+          onChange={(e) => setletters(e.target.value)}
+        />
+        <select
+          className={styles.typeSelect}
+          value={type}
+          onChange={(e) => settype(e.target.value)}
+        >
+          <option value="all">Wszystkie</option>
+          <option value="Fire">Fire</option>
+          <option value="Water">Water</option>
+          <option value="Normal">Normal</option>
+        </select>
+      </nav>
       {visible_pokemons.length != 0 ? (
         visible_pokemons.map((r) => (
           <PageCard key={r.id} id={r.id} name={r.name} type={r.type} />
         ))
       ) : (
-        <p> Nie ma takiego pokemona w naszej bazie 😓</p>
+        <h3 className={styles.not_found}>
+          {" "}
+          Nie ma takiego pokemona w naszej bazie 😓
+        </h3>
       )}
     </div>
   );
