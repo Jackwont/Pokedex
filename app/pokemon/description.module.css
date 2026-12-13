@@ -15,7 +15,7 @@
   flex-flow: column wrap;
   text-align: center;
   padding: 20px;
-  box-shadow: white 0 0 10;
+  box-shadow: var(--foreground) 0 0 10px;
   border-radius: 15px;
   margin-bottom: 10px;
   justify-content: center;
