@@ -1,15 +1,5 @@
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+import Link from "next/link";
 
 export const metadata = {
   title: "Pokedex - znajdz swojego pokemona",
@@ -18,7 +8,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
+    <html lang="en">
       <link
         rel="apple-touch-icon"
         sizes="180x180"
@@ -36,7 +26,19 @@ export default function RootLayout({ children }) {
         sizes="16x16"
         href="/favicon-16x16.png"
       ></link>
-      <body>{children}</body>
+      <body>
+        <nav>
+          <ul>
+            <li>
+              <Link href="/">Pokedex</Link>
+            </li>
+            <li>
+              <Link href="add">Dodaj swojego pokemona</Link>
+            </li>
+          </ul>
+        </nav>
+        {children}
+      </body>
     </html>
   );
 }
