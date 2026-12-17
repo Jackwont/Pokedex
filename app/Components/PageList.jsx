@@ -12,11 +12,13 @@ export default function PageList({ pokemons }) {
     searchRef.current.focus();
   }, []);
 
-  const visible_pokemons = pokemons.filter(
-    (p) =>
-      p.name.toLowerCase().includes(letters.toLowerCase()) &&
-      (type === "all" || p.type[0].toLowerCase() === type.toLowerCase()),
-  );
+  const visible_pokemons = pokemons
+    .filter(
+      (p) =>
+        p.name.toLowerCase().includes(letters.toLowerCase()) &&
+        (type === "all" || p.type[0].toLowerCase() === type.toLowerCase()),
+    )
+    .slice(0, 8);
 
   return (
     <div className={styles.PageList}>

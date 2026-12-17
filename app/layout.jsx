@@ -1,5 +1,5 @@
 import "./globals.css";
-import Link from "next/link";
+import NavLink from "./Components/NavLink";
 
 export const metadata = {
   title: "Pokedex - znajdz swojego pokemona",
@@ -27,16 +27,7 @@ export default function RootLayout({ children }) {
         href="/favicon-16x16.png"
       ></link>
       <body>
-        <nav>
-          <ul>
-            <li>
-              <Link href="/">Pokedex</Link>
-            </li>
-            <li>
-              <Link href="add">Dodaj swojego pokemona</Link>
-            </li>
-          </ul>
-        </nav>
+        <NavLink />
         {children}
       </body>
     </html>
