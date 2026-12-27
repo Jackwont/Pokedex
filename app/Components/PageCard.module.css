@@ -47,7 +47,7 @@
   background: var(--background);
   font-size: 14px;
   outline: none;
-  cursor: pointer;
+  cursor: text;
 }
 
 .search:focus,
