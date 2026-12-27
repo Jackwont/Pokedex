@@ -5,13 +5,13 @@ export default async function Top_page_on_pokemons({ children, params }) {
   const { id } = await params;
   return (
     <section>
-      <div className={styles.botNav}>
-        <Link href={`${Number(id) - 1}`}>
+      <div className={styles.nav}>
+        <Link className={styles.link} href={`${Number(id) - 1}`}>
           {(Number(id) <= 1) | (Number(id) > 20)
             ? "Brak pokemona"
             : "Poprzedni"}
         </Link>
-        <Link href={`${Number(id) + 1}`}>
+        <Link className={styles.link} href={`${Number(id) + 1}`}>
           {Number(id) >= 20 ? "Brak pokemona" : "Nastepny"}
         </Link>
       </div>

@@ -4,7 +4,7 @@
   align-items: center;
   justify-content: center;
   width: 100%;
-  height: 100vh;
+  min-height: 85vh;
 }
 .image {
   width: 300px;
@@ -174,7 +174,7 @@
 .followtheleader-line div {
   -webkit-animation: followtheleader 1.25s infinite backwards;
   animation: followtheleader 1.25s infinite backwards;
-  background-color: #ffffff;
+  background-color: var(--accent);
   border-radius: 100%;
   height: 100%;
   width: 100%;
@@ -183,29 +183,50 @@
 .followtheleader-line div:nth-child(1) {
   -webkit-animation-delay: 0.15s;
   animation-delay: 0.15s;
-  background-color: rgba(255, 255, 255, 0.9);
+  background-color: color-mix(in srgb, var(--accent) 90%, transparent);
 }
 
 .followtheleader-line div:nth-child(2) {
   -webkit-animation-delay: 0.3s;
   animation-delay: 0.3s;
-  background-color: rgba(255, 255, 255, 0.8);
+  background-color: color-mix(in srgb, var(--accent) 80%, transparent);
 }
 
 .followtheleader-line div:nth-child(3) {
   -webkit-animation-delay: 0.45s;
   animation-delay: 0.45s;
-  background-color: rgba(255, 255, 255, 0.7);
+  background-color: color-mix(in srgb, var(--accent) 70%, transparent);
 }
 
 .followtheleader-line div:nth-child(4) {
   -webkit-animation-delay: 0.6s;
   animation-delay: 0.6s;
-  background-color: rgba(255, 255, 255, 0.6);
+  background-color: color-mix(in srgb, var(--accent) 60%, transparent);
 }
 
 .followtheleader-line div:nth-child(5) {
   -webkit-animation-delay: 0.75s;
   animation-delay: 0.75s;
-  background-color: rgba(255, 255, 255, 0.5);
+  background-color: color-mix(in srgb, var(--accent) 50%, transparent);
+}
+
+.nav {
+  display: flex;
+  justify-content: space-around;
+  box-sizing: border-box;
+  border-top: var(--foreground) 1px solid;
+  margin-top: 10px;
+}
+
+.link {
+  margin-top: 10px;
+  border: var(--foreground) 1px solid;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.link:hover {
+  border: var(--foreground) 1px solid;
+  transition: all 0.5s ease;
+  box-shadow: var(--foreground) 0 0 10px;
 }

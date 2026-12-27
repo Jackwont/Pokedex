@@ -13,14 +13,14 @@ export default function NavLink() {
         className={styles.Link}
         aria-current={pathname === "/" ? "page" : false}
       >
-        Strona główna
+        <h3>Strona główna</h3>
       </Link>
       <Link
         href="/add"
         className={styles.Link}
         aria-current={pathname === "/add" ? "page" : false}
       >
-        Dodaj swojego pokemona
+        <h3>Dodaj swojego pokemona</h3>
       </Link>
     </nav>
   );

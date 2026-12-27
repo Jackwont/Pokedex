@@ -2,7 +2,7 @@ import { z } from "zod";
 
 export const pokemonShema = (pokemons) =>
   z.object({
-    id: z
+    id: z.coerce
       .number()
       .min(1, "ID jest obowiazkowe")
       .refine(
