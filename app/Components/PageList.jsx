@@ -1,9 +1,11 @@
 "use client";
 import PageCard from "./PageCard";
 import styles from "./PageCard.module.css";
+import { useLocalStorage } from "../hooks/useLocalStorage";
 import { useState, useRef, useEffect } from "react";
 
 export default function PageList({ pokemons }) {
+  const [all_pokemons, setall_pokemons] = useLocalStorage("pokemons", pokemons);
   const [letters, setletters] = useState("");
   const [type, settype] = useState("all");
   const searchRef = useRef(null);
@@ -12,7 +14,7 @@ export default function PageList({ pokemons }) {
     searchRef.current.focus();
   }, []);
 
-  const visible_pokemons = pokemons
+  const visible_pokemons = all_pokemons
     .filter(
       (p) =>
         p.name.toLowerCase().includes(letters.toLowerCase()) &&

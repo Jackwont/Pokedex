@@ -16,7 +16,7 @@ export default function NavLink() {
         Strona główna
       </Link>
       <Link
-        href="add"
+        href="/add"
         className={styles.Link}
         aria-current={pathname === "/add" ? "page" : false}
       >
